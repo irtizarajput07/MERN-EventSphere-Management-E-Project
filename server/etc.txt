@@ -1,0 +1,182 @@
+{
+  "message": "Expo created successfully",
+  "expo": {
+    "title": "Karachi Business Expo 2027",
+    "description": "Business and technology exhibition.",
+    "venue": "Karachi Expo Centre",
+    "location": "Karachi, Pakistan",
+    "startDate": "2027-04-10T00:00:00.000Z",
+    "endDate": "2027-04-12T00:00:00.000Z",
+    "registrationDeadline": "2027-04-01T00:00:00.000Z",
+    "status": "draft",
+    "createdBy": "6b1d3e5704201f2877bcdba3",
+    "_id": "6b1d4b439c6c0874c4531bdd",
+    "createdAt": "2026-12-12T13:25:23.176Z",
+    "updatedAt": "2026-12-12T13:25:23.176Z",
+    "__v": 0
+  }
+}
+
+//admin jwt token
+{
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWQzZTU3MDQyMDFmMjg3N2JjZGJhMyIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5NzA4NDc5NSwiZXhwIjoxNzk3Njg5NTk1fQ.GJu-uebwQPEO_nTBr1APjZscWp4qTEKtmR66ORLnq0A",
+  "user": {
+    "id": "6b1d3e5704201f2877bcdba3",
+    "name": "Irti Admin",
+    "email": "irtiadmin@gmail.com",
+    "role": "admin"
+  }
+}
+
+//exhibitior token
+{
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWQ1MDk5NzA1MmJhMzljZGEzOGNlMSIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTcwODUxMzYsImV4cCI6MTc5NzY4OTkzNn0.dKxcdSwBg9htifD2nIidn_NpYjDtaiX3Au1P_EpiHDM",
+  "user": {
+    "id": "6b1d50997052ba39cda38ce1",
+    "name": "Test Exhibitor",
+    "email": "exhibitor@gmail.com",
+    "role": "exhibitor"
+  }
+}
+
+{
+  "message": "All exhibitor applications fetched successfully",
+  "totalApplications": 1,
+  "applications": [
+    {
+      "_id": "6b1d58dc9acf8b033750671d",
+      "exhibitor": {
+        "_id": "6b1d50997052ba39cda38ce1",
+        "name": "Test Exhibitor",
+        "email": "exhibitor@gmail.com"
+      },
+      "expo": {
+        "_id": "6b1d4b439c6c0874c4531bdd",
+        "title": "Karachi Business Expo 2027",
+        "venue": "Karachi Expo Centre",
+        "location": "Karachi, Pakistan",
+        "startDate": "2027-04-10T00:00:00.000Z",
+        "endDate": "2027-04-12T00:00:00.000Z"
+      },
+      "companyName": "Tech Solutions Pakistan",
+      "applicationDescription": "We want to participate in Karachi Business Expo 2027 to showcase our products and services.",
+      "status": "pending",
+      "adminRemarks": "",
+      "createdAt": "2026-12-12T14:23:24.456Z",
+      "updatedAt": "2026-12-12T14:23:24.456Z",
+      "__v": 0
+    }
+  ]
+}
+
+{
+  "message": "Booth created successfully",
+  "booth": {
+    "expo": "6b1d4b439c6c0874c4531bdd",
+    "boothNumber": "A-101",
+    "size": "medium",
+    "price": 25000,
+    "status": "available",
+    "exhibitor": null,
+    "_id": "6b1d60e6a5914da9107fdc8a",
+    "createdAt": "2026-12-12T14:57:42.416Z",
+    "updatedAt": "2026-12-12T14:57:42.416Z",
+    "__v": 0
+  }
+}
+
+/Admin token
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWQzZTU3MDQyMDFmMjg3N2JjZGJhMyIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5NzA4NDc5NSwiZXhwIjoxNzk3Njg5NTk1fQ.GJu-uebwQPEO_nTBr1APjZscWp4qTEKtmR66ORLnq0A
+
+{
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWQzZTU3MDQyMDFmMjg3N2JjZGJhMyIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5Nzc3MjQyOCwiZXhwIjoxNzk4Mzc3MjI4fQ.tDx9_c1z9K6YoOuew7y7mC77uWa1FZ8kWb6NoDIe8Xc",
+  "user": {
+    "id": "6b1d3e5704201f2877bcdba3",
+    "name": "Irti Admin",
+    "email": "irtiadmin@gmail.com",
+    "role": "admin"
+  }
+}
+
+//Exhibitor token
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWQ1MDk5NzA1MmJhMzljZGEzOGNlMSIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTcwODUxMzYsImV4cCI6MTc5NzY4OTkzNn0.dKxcdSwBg9htifD2nIidn_NpYjDtaiX3Au1P_EpiHDM
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjNmMjU3NWQ3YTM5NDRmNzAyM2U2NCIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTc1MTc5MTEsImV4cCI6MTc5ODEyMjcxMX0.VdlcSEp_KjkDlclVHgak-VZ8p29XJQLTgt9SwrlrnSE",
+    "name": "Yasir Khan",
+    "email": "yasir00@gmail.com",
+    "role": "exhibitor"
+
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjNmMjU3NWQ3YTM5NDRmNzAyM2U2NCIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTc1MTgwMzksImV4cCI6MTc5ODEyMjgzOX0.d1HWUu4OdxY_yg98JeaBPyDILIam3Oxbm8bZiBkzSgA",
+    "id": "6b23f2575d7a3944f7023e64",
+    "name": "Yasir Khan",
+    "email": "yasir00@gmail.com",
+    "role": "exhibitor"
+
+    {
+  "message": "Login successful",
+  "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjNmMjU3NWQ3YTM5NDRmNzAyM2U2NCIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTc3NzA3NjIsImV4cCI6MTc5ODM3NTU2Mn0.yWSabwwXEZbpjK0eaj2RgVscPHrgaLT0r0auGqwkrwk",
+  "user": {
+    "id": "6b23f2575d7a3944f7023e64",
+    "name": "Yasir Khan",
+    "email": "yasir00@gmail.com",
+    "role": "exhibitor"
+  }
+}
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMjNmMjU3NWQ3YTM5NDRmNzAyM2U2NCIsInJvbGUiOiJleGhpYml0b3IiLCJpYXQiOjE3OTc1MTgwMzksImV4cCI6MTc5ODEyMjgzOX0.d1HWUu4OdxY_yg98JeaBPyDILIam3Oxbm8bZiBkzSgA
+
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWRjNDc0NWUzOWViYWZhM2E2OGJkYyIsInJvbGUiOiJhdHRlbmRlZSIsImlhdCI6MTc5NzExMjk0OSwiZXhwIjoxNzk3NzE3NzQ5fQ.zyxsGgMCNJUr9SrgBVdRjxGj7G0E3YWZ7G9nqbMCPSI",
+    "name": "Shahid",
+    "email": "shahidafridi10@gmail.com",
+    "role": "attendee"
+
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWYxMzlmNGZjMjJkZjc0OTY0MGRkOCIsInJvbGUiOiJhdHRlbmRlZSIsImlhdCI6MTc5NzE5ODc1MSwiZXhwIjoxNzk3ODAzNTUxfQ.N_CyEgjloEBc60ewqChgqlFBLIsgO8wY1s9_xG0GghI",
+    "name": "Amir",
+    "email": "amir05@gmail.com",
+    "role": "attendee"
+
+"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZiMWYxNTJlNGZjMjJkZjc0OTY0MGRkYSIsInJvbGUiOiJhdHRlbmRlZSIsImlhdCI6MTc5NzE5OTE1MCwiZXhwIjoxNzk3ODAzOTUwfQ.uX49iBJewQi-iPqAqNHF17-EMTwMm_JlnN8aj2tvQd0",
+
+    "name": "Shadab",
+    "email": "shadab07@gmail.com",
+    "role": "attendee"
+
+{
+  "message": "Product created successfully",
+  "product": {
+    "exhibitor": "6b1d50997052ba39cda38ce1",
+    "name": "Smart Watch X1",
+    "description": "Premium smart watch with fitness tracking and Bluetooth connectivity.",
+    "category": "Electronics",
+    "price": 8500,
+    "image": "https://example.com/smart-watch.jpg",
+    "status": "active",
+    "_id": "6b1d696a735e1281e36729c2",
+    "createdAt": "2026-12-12T15:34:02.681Z",
+    "updatedAt": "2026-12-12T15:34:02.681Z",
+    "__v": 0
+  }
+}
+
+{
+  "message": "Your staff fetched successfully",
+  "totalStaff": 1,
+  "staff": [
+    {
+      "_id": "6b1d6b0ed22b3ac5a60a896f",
+      "exhibitor": "6b1d50997052ba39cda38ce1",
+      "name": "Ali Ahmed",
+      "email": "ali.ahmed@gmail.com",
+      "phone": "03001234567",
+      "designation": "Sales Executive",
+      "status": "active",
+      "createdAt": "2026-12-12T15:41:02.022Z",
+      "updatedAt": "2026-12-12T15:41:02.022Z",
+      "__v": 0
+    }
+  ]
+}

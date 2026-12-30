@@ -1,0 +1,619 @@
+.unified-portal.exhibitor-dashboard,
+.unified-portal.attendee-page {
+  background: #f5f6fa;
+  color: #202124;
+  font-family: Arial, sans-serif;
+}
+
+.unified-sidebar nav {
+  gap: 8px;
+}
+
+.unified-sidebar nav button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: transparent;
+  color: #ccc;
+  border: 0;
+  border-radius: 7px;
+  padding: 13px 15px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: inherit;
+  letter-spacing: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+  overflow-wrap: anywhere;
+}
+
+.unified-sidebar nav button:hover,
+.unified-sidebar nav button.active {
+  background: #d4af37;
+  color: #171717;
+}
+
+.unified-sidebar nav button:focus-visible,
+.unified-portal .header-actions button:focus-visible,
+.unified-login button:focus-visible {
+  outline: 2px solid #9a7b18;
+  outline-offset: 3px;
+}
+
+.unified-nav-count {
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.unified-portal .topbar {
+  gap: 16px;
+}
+
+.unified-portal .topbar h1 {
+  overflow-wrap: anywhere;
+}
+
+.unified-portal .exhibitor-content,
+.unified-portal .attendee-main {
+  background: #f5f6fa;
+  padding: 35px;
+  min-width: 0;
+}
+
+.unified-portal .attendee-main {
+  display: block;
+}
+
+.unified-portal .attendee-main > * + * {
+  margin-top: 30px;
+}
+
+.unified-portal .dashboard-content > div:first-child > h2 {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.unified-portal .dashboard-content > div:first-child > p {
+  color: #777;
+}
+
+.unified-portal .stats-grid {
+  margin-bottom: 30px;
+}
+
+.unified-stat-description {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.unified-portal .exhibitor-section,
+.unified-portal .attendee-section {
+  border-radius: 10px;
+  border-color: #eee;
+  background: white;
+  padding: 25px;
+}
+
+.unified-portal .exhibitor-section-heading .exhibitor-eyebrow,
+.unified-portal .section-heading .section-eyebrow {
+  display: block;
+  color: #8a6d13;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.8px;
+  margin: 0 0 8px;
+}
+
+.unified-portal .exhibitor-section-heading h2,
+.unified-portal .section-heading h2 {
+  color: #171717;
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+
+.unified-portal .exhibitor-section-heading p:not(.exhibitor-eyebrow),
+.unified-portal .section-heading p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.unified-portal .exhibitor-primary-btn,
+.unified-portal .attendee-main .planner-primary {
+  background: #d4af37;
+  color: #171717;
+  border-color: #d4af37;
+}
+
+.unified-portal .exhibitor-primary-btn:hover:not(:disabled),
+.unified-portal .attendee-main .planner-primary:hover:not(:disabled) {
+  background: #bd9825;
+  color: #171717;
+  border-color: #bd9825;
+}
+
+.unified-portal .exhibitor-quick-card,
+.unified-portal .attendee-quick-link {
+  border: 1px solid #eee;
+  background: #fff;
+  color: #171717;
+  border-radius: 10px;
+}
+
+.unified-portal .exhibitor-quick-card:hover,
+.unified-portal .attendee-quick-link:hover {
+  border-color: #d4af37;
+  background: #f5f0df;
+}
+
+.unified-portal .exhibitor-quick-card:focus-visible,
+.unified-portal .attendee-quick-link:focus-visible {
+  outline: 2px solid #9a7b18;
+  outline-offset: 2px;
+}
+
+.unified-login {
+  font-family: Arial, sans-serif;
+  background: #171717;
+}
+
+.unified-login .login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 35px;
+  background: #fff;
+  color: #202124;
+  border-radius: 12px;
+  box-shadow: none;
+}
+
+.unified-login .login-card h1 {
+  color: #b08d22;
+  text-align: center;
+  font-size: 2em;
+  margin: 0 0 10px;
+}
+
+.unified-login .login-card > p {
+  color: #777;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.unified-login .login-card label {
+  display: block;
+  color: #202124;
+  font-size: inherit;
+  font-weight: 400;
+  margin: 16px 0 8px;
+}
+
+.unified-login .login-card input {
+  width: 100%;
+  height: auto;
+  min-height: 43px;
+  padding: 12px;
+  color: #202124;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  font-family: inherit;
+}
+
+.unified-login .login-card input:focus {
+  border-color: #b08d22;
+  outline: 2px solid #d4af37;
+  outline-offset: 1px;
+  box-shadow: none;
+}
+
+.unified-login .login-card button[type="submit"] {
+  width: 100%;
+  height: auto;
+  padding: 13px;
+  margin-top: 22px;
+  background: #d4af37;
+  color: #171717;
+  border: 0;
+  border-radius: 6px;
+  font-family: inherit;
+  font-weight: bold;
+}
+
+.unified-login .login-card button[type="submit"]:hover:not(:disabled) {
+  background: #bd9825;
+}
+
+.unified-login .login-card .exhibitor-field {
+  margin: 0;
+}
+
+.unified-login .unified-password-field {
+  position: relative;
+}
+
+.unified-login .unified-password-field input {
+  padding-right: 45px;
+}
+
+.unified-login .login-card .unified-password-eye {
+  position: absolute;
+  top: 0;
+  right: 12px;
+  width: 24px;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: #555;
+  border: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.unified-login .login-card .exhibitor-switch,
+.unified-login .login-card .attendee-auth-switch {
+  margin-top: 20px;
+  margin-bottom: 0;
+  color: #777;
+  font-size: 14px;
+  text-align: center;
+}
+
+.unified-login .login-card .exhibitor-switch button,
+.unified-login .login-card .attendee-auth-switch-button {
+  background: transparent;
+  color: #8a6d13;
+  width: auto;
+  padding: 4px;
+  margin: 0 0 0 4px;
+  border: 0;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.unified-login .login-card .unified-auth-note {
+  font-size: 13px;
+  color: #777;
+  margin: 15px 0 0;
+}
+
+.unified-portal-error {
+  color: #d32f2f;
+  padding: 12px 35px;
+}
+
+.logout-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .unified-portal .exhibitor-content,
+  .unified-portal .attendee-main {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 600px) {
+  .unified-portal .exhibitor-content,
+  .unified-portal .attendee-main {
+    padding: 20px;
+  }
+
+  .unified-portal .topbar {
+    flex-wrap: wrap;
+  }
+
+  .unified-portal .exhibitor-section,
+  .unified-portal .attendee-section {
+    padding: 17px;
+  }
+
+  .unified-login .login-card {
+    padding: 25px;
+  }
+
+  .unified-portal-error {
+    padding: 12px 20px;
+  }
+}
+
+.unified-portal .attendee-main .register-expo-button,
+.unified-portal .attendee-main .support-submit-button,
+.unified-portal .attendee-directory .directory-primary-button,
+.unified-portal .attendee-session-module .session-register-button,
+.unified-portal .attendee-venue-tab.attendee-venue-tab-active {
+  background: #d4af37;
+  color: #171717;
+  border-color: #d4af37;
+}
+
+.unified-portal .attendee-main .register-expo-button:hover:not(:disabled),
+.unified-portal .attendee-main .support-submit-button:hover:not(:disabled),
+.unified-portal .attendee-directory .directory-primary-button:hover:not(:disabled),
+.unified-portal .attendee-session-module .session-register-button:hover:not(:disabled),
+.unified-portal .attendee-venue-tab.attendee-venue-tab-active:hover {
+  background: #bd9825;
+  color: #171717;
+  border-color: #bd9825;
+}
+
+.app {
+  --portal-gold: #d4af37;
+  --portal-gold-dark: #8a6d13;
+  --portal-workspace: #f0e8d9;
+  --portal-surface: #fffaf0;
+  --portal-border: #e4d7be;
+  --portal-text: #29251e;
+  --portal-shadow: 0 5px 20px rgba(75, 55, 20, 0.07);
+}
+
+.app .main-content {
+  background: linear-gradient(
+    135deg,
+    #f0e8d9 0%,
+    #f7f3eb 55%,
+    #f2eadc 100%
+  );
+  color: var(--portal-text);
+}
+
+.app .main-content > .topbar {
+  background: linear-gradient(
+    110deg,
+    #171717 0%,
+    #29241c 65%,
+    #39301e 100%
+  );
+  border-bottom: 2px solid var(--portal-gold);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.app .main-content > .topbar h1 {
+  color: #fff8e8;
+}
+
+.app .main-content > .topbar p {
+  color: #d5cbb5;
+}
+
+.app .main-content > .topbar .refresh-button {
+  background: var(--portal-gold);
+  color: #171717;
+}
+
+.app .main-content > .topbar .refresh-button:hover:not(:disabled) {
+  background: #e5c35d;
+}
+
+.app .main-content > .topbar .logout-button {
+  background: transparent;
+  color: #f3dfb0;
+  box-shadow: inset 0 0 0 1px rgba(212, 175, 55, 0.7);
+  transition: background 0.2s, color 0.2s;
+}
+
+.app .main-content > .topbar .logout-button:hover:not(:disabled) {
+  background: var(--portal-gold);
+  color: #171717;
+}
+
+.app .main-content .dashboard-content {
+  background: transparent;
+}
+
+.app .main-content .dashboard-content > h2,
+.app .main-content .dashboard-content > div:first-child > h2 {
+  color: var(--portal-text);
+}
+
+.app .main-content :is(
+  .stat-card,
+  .chart-card,
+  .activity-section,
+  .expo-form-card,
+  .expo-table-card,
+  .booth-stat-card,
+  .booth-form-card,
+  .booth-table-card,
+  .booth-floor-card,
+  .booth-floor-details,
+  .exhibitor-stat-card,
+  .exhibitor-table-wrapper,
+  .exhibitor-modal,
+  .application-summary > div,
+  .application-card,
+  .application-documents-section,
+  .attendee-stat-card,
+  .attendee-toolbar,
+  .attendee-table-card,
+  .attendee-modal,
+  .session-stat-card,
+  .session-table-wrapper,
+  .session-modal,
+  .speaker-stat-card,
+  .speaker-table-wrapper,
+  .speaker-modal,
+  .schedule-stat-card,
+  .schedule-table-container,
+  .schedule-modal,
+  .location-stat-card,
+  .location-form-card,
+  .location-table-card,
+  .support-stat-card,
+  .support-table-wrapper,
+  .support-modal,
+  .admin-registration-stat-card,
+  .admin-registration-filter-card,
+  .admin-registration-card,
+  .admin-registration-tabs,
+  .admin-feedback-stat-card,
+  .admin-feedback-filter-card,
+  .admin-feedback-distribution,
+  .admin-feedback-review-card,
+  .exhibitor-section,
+  .exhibitor-expo-card,
+  .exhibitor-profile-card,
+  .exhibitor-application-card,
+  .exhibitor-booth-card,
+  .exhibitor-quick-card,
+  .exhibitor-floor-plan,
+  .attendee-section,
+  .attendee-quick-link,
+  .my-registration-card,
+  .attendee-schedule-card,
+  .attendee-support-ticket-card,
+  .support-form-card,
+  .directory-exhibitor-card,
+  .directory-product-card,
+  .directory-booth-card,
+  .attendee-session-card,
+  .session-speaker-card,
+  .planner-card,
+  .attendee-venue-location-card,
+  .attendee-venue-map-card,
+  .attendee-venue-exhibitor-profile
+) {
+  background-color: var(--portal-surface);
+  box-shadow: var(--portal-shadow);
+}
+
+.app .main-content :is(
+  .chart-card,
+  .activity-section,
+  .expo-form-card,
+  .expo-table-card,
+  .booth-form-card,
+  .booth-table-card,
+  .exhibitor-table-wrapper,
+  .attendee-table-card,
+  .session-table-wrapper,
+  .speaker-table-wrapper,
+  .schedule-table-container,
+  .location-form-card,
+  .location-table-card,
+  .support-table-wrapper,
+  .admin-registration-filter-card,
+  .admin-feedback-filter-card,
+  .exhibitor-section,
+  .attendee-section
+) {
+  border: 1px solid var(--portal-border);
+}
+
+.app .main-content .stat-card {
+  border-color: var(--portal-border);
+  border-left: 4px solid var(--portal-gold);
+}
+
+.app .main-content .stat-card h2 {
+  color: #29251e;
+}
+
+.app .main-content .stat-card h3 {
+  color: #706550;
+}
+
+.app .main-content .chart-track {
+  background: #ece3d1;
+}
+
+.app .main-content .chart-bar {
+  background: linear-gradient(
+    90deg,
+    #b38c22,
+    #dfb948
+  );
+}
+
+.app .main-content table thead th {
+  background: #ebdfc5;
+  color: #4a3820;
+  border-bottom-color: #d9c7a3;
+  font-weight: 600;
+}
+
+.app .main-content table tbody td {
+  border-bottom-color: #e8dfcd;
+}
+
+.app .main-content table tbody tr:hover {
+  background-color: #f5ecd9;
+}
+
+.app .main-content :is(
+  .expo-secondary-button,
+  .booth-secondary-button,
+  .location-secondary-button,
+  .admin-registration-secondary-button,
+  .admin-feedback-secondary-button,
+  .directory-secondary-button,
+  .session-secondary-button,
+  .exhibitor-secondary-btn,
+  .support-refresh-button
+) {
+  background-color: #efe4cf;
+  color: #57451f;
+  border-color: #d9c7a3;
+}
+
+.app .main-content :is(
+  .expo-secondary-button,
+  .booth-secondary-button,
+  .location-secondary-button,
+  .admin-registration-secondary-button,
+  .admin-feedback-secondary-button,
+  .directory-secondary-button,
+  .session-secondary-button,
+  .exhibitor-secondary-btn,
+  .support-refresh-button
+):hover:not(:disabled) {
+  background-color: #e5d4b2;
+  color: #3c2d12;
+}
+
+.app .main-content :is(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+  select,
+  textarea
+) {
+  background-color: #fffdf9;
+  border-color: #d8c9ad;
+  color: #29251e;
+}
+
+.app .main-content :is(
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+  select,
+  textarea
+):focus-visible {
+  border-color: var(--portal-gold);
+  outline: 2px solid rgba(212, 175, 55, 0.45);
+  outline-offset: 1px;
+}
+
+.app .main-content :is(
+  .exhibitor-quick-card,
+  .attendee-quick-link
+):hover {
+  background-color: #f3e6c9;
+  border-color: var(--portal-gold);
+}
+
+.app .main-content .activity-item {
+  border-bottom-color: #e8dfcd;
+}

@@ -1,0 +1,417 @@
+.support-management {
+  width: 100%;
+  color: #222;
+}
+
+.support-management .support-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.support-management .support-header h2 {
+  margin: 0 0 7px;
+}
+
+.support-management .support-header p {
+  margin: 0;
+  color: #777;
+}
+
+.support-management .support-refresh-btn,
+.support-management .support-view-btn,
+.support-management .support-save-btn,
+.support-management .support-cancel-btn,
+.support-management .support-clear-btn {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.support-management .support-refresh-btn,
+.support-management .support-view-btn {
+  background: #222;
+  color: white;
+}
+
+.support-management .support-refresh-btn:hover:not(:disabled),
+.support-management .support-view-btn:hover:not(:disabled),
+.support-management .support-save-btn:hover:not(:disabled) {
+  background: #171717;
+}
+
+.support-management .support-stats {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.support-management .support-stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 9px;
+  border: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.support-management .support-stat-card span {
+  color: #777;
+  font-size: 14px;
+}
+
+.support-management .support-stat-card strong {
+  font-size: 26px;
+  color: #222;
+}
+
+.support-management .support-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.support-management .support-filters input,
+.support-management .support-filters select,
+.support-management .support-reply-form select,
+.support-management .support-reply-form textarea {
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font: inherit;
+  box-sizing: border-box;
+  background: white;
+  color: #222;
+}
+
+.support-management .support-filters input:focus,
+.support-management .support-filters select:focus,
+.support-management .support-reply-form select:focus,
+.support-management .support-reply-form textarea:focus {
+  outline: none;
+  border-color: #777;
+}
+
+.support-management .support-filters input {
+  flex: 1 1 270px;
+  min-width: 0;
+}
+
+.support-management .support-filters select {
+  flex: 1 1 140px;
+  min-width: 0;
+}
+
+.support-management .support-clear-btn {
+  background: #eee;
+  color: #222;
+  min-height: 40px;
+}
+
+.support-management .support-clear-btn:hover:not(:disabled),
+.support-management .support-cancel-btn:hover:not(:disabled) {
+  background: #e5e5e5;
+}
+
+.support-management .support-results {
+  margin-bottom: 15px;
+  color: #777;
+  font-size: 13px;
+}
+
+.support-management .support-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 9px;
+  border: 1px solid #e5e5e5;
+}
+
+.support-management .support-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.support-management .support-table th,
+.support-management .support-table td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+  overflow-wrap: anywhere;
+}
+
+.support-management .support-table th {
+  background: #f7f7f7;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.support-management .support-table tr:last-child td {
+  border-bottom: none;
+}
+
+.support-management .support-table td small {
+  display: block;
+  color: #777;
+  margin-top: 4px;
+}
+
+.support-management .support-table td .support-user-role {
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.support-management .support-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  background: #eee;
+  white-space: nowrap;
+}
+
+.support-management .support-status.status-pending {
+  background: #fff1cf;
+  color: #805900;
+}
+
+.support-management .support-status.status-in-progress {
+  background: #dcecff;
+  color: #14549a;
+}
+
+.support-management .support-status.status-resolved {
+  background: #dff5e5;
+  color: #176b32;
+}
+
+.support-management .support-status.status-rejected {
+  background: #ffe0e0;
+  color: #a32121;
+}
+
+.support-management .support-message {
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 8px;
+}
+
+.support-management .support-alert {
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  overflow-wrap: anywhere;
+}
+
+.support-management .support-error {
+  background: #ffe4e4;
+  color: #a32121;
+}
+
+.support-management .support-success {
+  background: #e0f5e5;
+  color: #176b32;
+}
+
+.support-management .support-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.support-management .support-modal {
+  background: white;
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: 10px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.support-management .support-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.support-management .support-modal-header h3 {
+  margin: 0;
+}
+
+.support-management .support-close-btn {
+  border: none;
+  background: transparent;
+  font-size: 28px;
+  color: #222;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.support-management .support-ticket-details p {
+  margin: 9px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.support-management .support-message-box {
+  margin-top: 15px;
+  padding: 14px;
+  background: #f6f6f6;
+  border-radius: 7px;
+}
+
+.support-management .support-message-box p {
+  margin-bottom: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.support-management .support-reply-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.support-management .support-reply-form label {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.support-management .support-reply-form select,
+.support-management .support-reply-form textarea {
+  width: 100%;
+}
+
+.support-management .support-reply-form textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.5;
+}
+
+.support-management .support-character-count {
+  color: #777;
+  font-size: 12px;
+  text-align: right;
+}
+
+.support-management .support-reply-form .support-alert {
+  margin-bottom: 0;
+}
+
+.support-management .support-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.support-management .support-cancel-btn {
+  background: #eee;
+  color: #222;
+}
+
+.support-management .support-save-btn {
+  background: #222;
+  color: white;
+}
+
+.support-management .support-save-btn:disabled,
+.support-management .support-refresh-btn:disabled,
+.support-management .support-view-btn:disabled,
+.support-management .support-cancel-btn:disabled,
+.support-management .support-close-btn:disabled,
+.support-management .support-clear-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.support-management .support-reply-form select:disabled,
+.support-management .support-reply-form textarea:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 1200px) {
+  .support-management .support-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .support-management .support-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .support-management .support-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .support-management .support-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .support-management .support-filters input,
+  .support-management .support-filters select {
+    flex: initial;
+    width: 100%;
+  }
+
+  .support-management .support-clear-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .support-management .support-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .support-management .support-stat-card {
+    padding: 16px;
+  }
+
+  .support-management .support-modal-overlay {
+    padding: 12px;
+  }
+
+  .support-management .support-modal {
+    padding: 16px;
+  }
+
+  .support-management .support-modal-actions {
+    flex-direction: column;
+  }
+
+  .support-management .support-modal-actions button {
+    width: 100%;
+  }
+}

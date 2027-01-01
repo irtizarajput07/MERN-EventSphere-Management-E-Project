@@ -1,0 +1,69 @@
+[{
+  "_id": {
+    "$oid": "6b1d54d89acf8b033750671c"
+  },
+  "user": {
+    "$oid": "6b1d50997052ba39cda38ce1"
+  },
+  "companyName": "Tech Solutions Pakistan",
+  "industry": "Information Technology",
+  "description": "We provide software development and IT services.",
+  "website": "https://example.com",
+  "phone": "03001234567",
+  "address": "Karachi, Pakistan",
+  "logo": "",
+  "createdAt": {
+    "$date": "2026-12-12T14:06:16.093Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T14:06:16.093Z"
+  },
+  "__v": 0,
+  "referenceRevision": 9
+},
+{
+  "_id": {
+    "$oid": "6b24124da78aa6c8680c28f7"
+  },
+  "user": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "companyName": "Athlenics Sports",
+  "industry": "Sports Manufacturer",
+  "description": "A customize sports and casuals wears store.",
+  "website": "",
+  "phone": "03198566116",
+  "address": "R-418 BLOCK-1 SAADI GARDEN NEAR JAMIA MASJID HAZRAT BILAL",
+  "logo": "",
+  "createdAt": {
+    "$date": "2026-12-17T16:48:13.182Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T16:48:13.182Z"
+  },
+  "__v": 0,
+  "referenceRevision": 1
+},
+{
+  "_id": {
+    "$oid": "6b2da4364515334ed7369a72"
+  },
+  "user": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "companyName": "Lucky Cement",
+  "industry": "cement and construction materials",
+  "description": "Lucky Cement is one of Pakistan's largest cement manufacturers and the flagship company of the Yunus Brothers Group, founded in 1993 and headquartered in Karachi.",
+  "website": "www.luckycement12.com",
+  "phone": "+92 3547238293",
+  "address": "Industrial Area, Karachi, Pakistan",
+  "logo": "",
+  "createdAt": {
+    "$date": "2026-12-24T23:01:10.786Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:01:10.786Z"
+  },
+  "__v": 0,
+  "referenceRevision": 5
+}]

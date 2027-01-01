@@ -1,0 +1,175 @@
+[{
+  "_id": {
+    "$oid": "6b288902cc763b3d04e8ff32"
+  },
+  "attendee": {
+    "$oid": "6b1f152e4fc22df749640dda"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2027-06-09T05:00:00.000Z"
+  },
+  "message": "Technology Expo reminder",
+  "status": "completed",
+  "createdAt": {
+    "$date": "2026-12-21T02:03:46.020Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T02:04:09.236Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b292742a53063b26ac3e4f3"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:01:00.000Z"
+  },
+  "message": "This is a rescheduled reminder for Karachi Technology Expo 2027.",
+  "status": "active",
+  "notificationStatus": "sent",
+  "notificationAttemptId": "0ca9e663-f3d3-43cc-ba51-282e24c5d74d",
+  "notificationStartedAt": {
+    "$date": "2026-12-21T14:01:05.788Z"
+  },
+  "notificationSentAt": {
+    "$date": "2026-12-21T14:01:08.407Z"
+  },
+  "notificationError": "",
+  "createdAt": {
+    "$date": "2026-12-21T13:18:58.688Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:01:08.411Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b29315abd6b694d1c4c8df2"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:06:00.000Z"
+  },
+  "message": "This reminder should not be delivered because it will be cancelled.",
+  "status": "cancelled",
+  "notificationStatus": "skipped",
+  "notificationAttemptId": null,
+  "notificationStartedAt": null,
+  "notificationSentAt": null,
+  "notificationError": "Reminder is no longer active.",
+  "createdAt": {
+    "$date": "2026-12-21T14:02:02.216Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:02:40.621Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b293252bd6b694d1c4c8df3"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:09:00.000Z"
+  },
+  "message": "This reminder should not be delivered because it has been marked as completed.",
+  "status": "completed",
+  "notificationStatus": "skipped",
+  "notificationAttemptId": null,
+  "notificationStartedAt": null,
+  "notificationSentAt": null,
+  "notificationError": "Reminder is no longer active.",
+  "createdAt": {
+    "$date": "2026-12-21T14:06:10.098Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:06:26.986Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b29398683b2e789dd9db689"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:39:00.000Z"
+  },
+  "message": "Updated reminder message without rescheduling.",
+  "status": "active",
+  "notificationStatus": "sent",
+  "notificationAttemptId": "f256501d-6657-40c8-a127-b24418445032",
+  "notificationStartedAt": {
+    "$date": "2026-12-21T14:40:23.687Z"
+  },
+  "notificationSentAt": {
+    "$date": "2026-12-21T14:40:26.250Z"
+  },
+  "notificationError": "",
+  "createdAt": {
+    "$date": "2026-12-21T14:36:54.582Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:43:38.837Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b294bcaae3fcd59de033cad"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T15:57:00.000Z"
+  },
+  "message": "This is a frontend automatic email notification test for Karachi Technology Expo 2027.",
+  "status": "active",
+  "notificationStatus": "sent",
+  "notificationAttemptId": "6d7ed468-4a3e-4f18-a21c-018e2d773378",
+  "notificationStartedAt": {
+    "$date": "2026-12-21T15:57:51.255Z"
+  },
+  "notificationSentAt": {
+    "$date": "2026-12-21T15:57:53.812Z"
+  },
+  "notificationError": "",
+  "createdAt": {
+    "$date": "2026-12-21T15:54:50.315Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T15:57:53.813Z"
+  },
+  "__v": 0
+}]

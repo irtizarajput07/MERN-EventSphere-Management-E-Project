@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "6b2aaa258e4ebf2fd169304b"
+  },
+  "expo": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "name": "Main Exhibition Hall",
+  "description": "Main exhibition area for exhibitors and attendees.",
+  "building": "Hall 1",
+  "floor": "Ground Floor",
+  "capacity": 500,
+  "type": "exhibition-hall",
+  "createdAt": {
+    "$date": "2026-12-22T16:49:41.115Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T16:49:41.115Z"
+  },
+  "__v": 0
+}]

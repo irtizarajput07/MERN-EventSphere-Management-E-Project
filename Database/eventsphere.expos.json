@@ -1,0 +1,118 @@
+[{
+  "_id": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "title": "Karachi Technology Expo 2027",
+  "description": "A technology exhibition showcasing software, electronics and IT solutions.",
+  "venue": "Karachi Expo Center",
+  "location": "Karachi, Pakistan",
+  "startDate": {
+    "$date": "2027-06-10T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2027-06-12T00:00:00.000Z"
+  },
+  "registrationDeadline": {
+    "$date": "2027-05-30T00:00:00.000Z"
+  },
+  "status": "published",
+  "createdBy": {
+    "$oid": "6b1d3e5704201f2877bcdba3"
+  },
+  "createdAt": {
+    "$date": "2026-12-12T14:30:10.677Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T20:17:57.334Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b20ffa37233f4798b0378fe"
+  },
+  "title": "Karachi Education Expo 2027",
+  "description": "A major educational exhibition featuring universities, colleges and professional institutions.",
+  "venue": "Karachi Expo Center",
+  "location": "Karachi, Pakistan",
+  "startDate": {
+    "$date": "2027-01-02T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2027-01-05T00:00:00.000Z"
+  },
+  "registrationDeadline": {
+    "$date": "2026-12-25T00:00:00.000Z"
+  },
+  "status": "published",
+  "createdBy": {
+    "$oid": "6b1d3e5704201f2877bcdba3"
+  },
+  "createdAt": {
+    "$date": "2026-12-15T08:51:47.224Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T22:32:38.524Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "title": "Karachi Business Expo 2027",
+  "description": "A business exhibition connecting entrepreneurs, companies, investors and industry professionals.",
+  "venue": "Karachi Expo Center",
+  "location": "Karachi, Pakistan",
+  "startDate": {
+    "$date": "2027-04-10T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2027-04-12T00:00:00.000Z"
+  },
+  "registrationDeadline": {
+    "$date": "2027-04-05T00:00:00.000Z"
+  },
+  "status": "published",
+  "createdBy": {
+    "$oid": "6b1d3e5704201f2877bcdba3"
+  },
+  "createdAt": {
+    "$date": "2026-12-15T20:13:23.035Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T20:17:47.422Z"
+  },
+  "__v": 0,
+  "registrationRevision": 4
+},
+{
+  "_id": {
+    "$oid": "6b3417fb5a4f5825efb0f958"
+  },
+  "title": "Karachi Cattle Expo",
+  "description": "This is Cattle Expo.",
+  "venue": "Karachi Expo Center",
+  "location": "Karachi, Pakistan",
+  "startDate": {
+    "$date": "2027-09-10T00:00:00.000Z"
+  },
+  "endDate": {
+    "$date": "2027-09-20T00:00:00.000Z"
+  },
+  "registrationDeadline": {
+    "$date": "2027-09-03T00:00:00.000Z"
+  },
+  "status": "published",
+  "createdBy": {
+    "$oid": "6b1d3e5704201f2877bcdba3"
+  },
+  "createdAt": {
+    "$date": "2026-12-29T20:28:43.287Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-29T20:29:03.138Z"
+  },
+  "__v": 0,
+  "registrationRevision": 1
+}]

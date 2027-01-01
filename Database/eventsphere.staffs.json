@@ -1,0 +1,20 @@
+[{
+  "_id": {
+    "$oid": "6b2da5514515334ed7369a74"
+  },
+  "exhibitor": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Hamza Malik",
+  "email": "hamzamalik00@gmail.com",
+  "phone": "03568392034",
+  "designation": "HR Member",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-24T23:05:53.191Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:05:53.191Z"
+  },
+  "__v": 0
+}]

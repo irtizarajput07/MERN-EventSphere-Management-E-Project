@@ -1,0 +1,26 @@
+[{
+  "_id": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "expo": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "title": "Introduction to Web Development",
+  "description": "Learn the fundamentals of modern web development.",
+  "date": {
+    "$date": "2027-04-10T00:00:00.000Z"
+  },
+  "startTime": "11:00 AM",
+  "endTime": "12:00 PM",
+  "capacity": 2,
+  "registeredCount": 1,
+  "status": "scheduled",
+  "createdAt": {
+    "$date": "2026-12-13T21:36:32.575Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T16:27:38.424Z"
+  },
+  "__v": 0,
+  "referenceRevision": 1
+}]

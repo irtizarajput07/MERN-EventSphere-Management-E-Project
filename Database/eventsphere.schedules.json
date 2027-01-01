@@ -1,0 +1,86 @@
+[{
+  "_id": {
+    "$oid": "6b22d3b926b76ffa01e1d5d6"
+  },
+  "expo": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "speaker": {
+    "$oid": "6b22c11313e91d8e6a34d977"
+  },
+  "title": "Introduction to Web Development",
+  "description": "An introductory workshop covering HTML, CSS and JavaScript fundamentals for beginners.",
+  "type": "workshop",
+  "date": {
+    "$date": "2027-04-11T00:00:00.000Z"
+  },
+  "startTime": "10:00",
+  "endTime": "11:00",
+  "location": "Main Exhibition Hall",
+  "createdAt": {
+    "$date": "2026-12-16T18:08:57.693Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T18:08:57.693Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b231d15bee3391d0434b2b2"
+  },
+  "expo": {
+    "$oid": "6b20ffa37233f4798b0378fe"
+  },
+  "session": null,
+  "speaker": null,
+  "title": "Opening Ceremony",
+  "description": "Official opening ceremony of Karachi Education Expo 2027.",
+  "type": "opening",
+  "date": {
+    "$date": "2027-01-02T00:00:00.000Z"
+  },
+  "startTime": "10:00 AM",
+  "endTime": "11:00 AM",
+  "location": "Karachi Expo Center - Main Hall",
+  "createdAt": {
+    "$date": "2026-12-16T23:21:57.251Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T23:21:57.251Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b231e12bee3391d0434b2b3"
+  },
+  "expo": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "speaker": {
+    "$oid": "6b22c11313e91d8e6a34d977"
+  },
+  "title": "Introduction to Web Development",
+  "description": "Learn the fundamentals of web development with Ali Ahmed.",
+  "type": "session",
+  "date": {
+    "$date": "2027-04-10T00:00:00.000Z"
+  },
+  "startTime": "11:00 AM",
+  "endTime": "12:00 PM",
+  "location": "Karachi Expo Centre",
+  "createdAt": {
+    "$date": "2026-12-16T23:26:10.811Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T23:26:10.811Z"
+  },
+  "__v": 0
+}]

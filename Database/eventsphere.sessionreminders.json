@@ -1,0 +1,64 @@
+[{
+  "_id": {
+    "$oid": "6b2932f7bd6b694d1c4c8df4"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:22:00.000Z"
+  },
+  "message": "This is a rescheduled reminder for Introduction to Web Development.",
+  "status": "active",
+  "notificationStatus": "sent",
+  "notificationAttemptId": "c4b885ea-8768-40ca-a9bf-9779a08b5e3b",
+  "notificationStartedAt": {
+    "$date": "2026-12-21T14:22:12.650Z"
+  },
+  "notificationSentAt": {
+    "$date": "2026-12-21T14:22:16.954Z"
+  },
+  "notificationError": "",
+  "createdAt": {
+    "$date": "2026-12-21T14:08:55.615Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:22:16.959Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2936d383b2e789dd9db687"
+  },
+  "attendee": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "reminderDate": {
+    "$date": "2026-12-21T14:29:00.000Z"
+  },
+  "message": "This reminder should not be delivered because it will be deleted.",
+  "status": "active",
+  "notificationStatus": "sent",
+  "notificationAttemptId": "ae065593-2c91-487e-a843-8f2c7314e6e6",
+  "notificationStartedAt": {
+    "$date": "2026-12-21T14:29:12.773Z"
+  },
+  "notificationSentAt": {
+    "$date": "2026-12-21T14:29:15.199Z"
+  },
+  "notificationError": "",
+  "createdAt": {
+    "$date": "2026-12-21T14:25:23.720Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T14:29:15.199Z"
+  },
+  "__v": 0
+}]

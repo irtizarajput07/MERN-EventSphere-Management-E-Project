@@ -1,0 +1,213 @@
+[{
+  "_id": {
+    "$oid": "6b1d35e6fb2aecb1be55de94"
+  },
+  "name": "Duaa",
+  "email": "duaa11@gmail.com",
+  "password": "$2b$10$/5rTWlxXbsPP.rbgdu9l/unCV3c7Wz3tYuH.MxmOVSuIGETRwfpwK",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-12T11:54:14.892Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T14:05:16.593Z"
+  },
+  "__v": 0,
+  "tokenVersion": 2
+},
+{
+  "_id": {
+    "$oid": "6b1d3e5704201f2877bcdba3"
+  },
+  "name": "Irti Admin",
+  "email": "irtiadmin@gmail.com",
+  "password": "$2b$10$wZ3jHpk4W.LJfmvw6gISNe2z4ZY7tIrn6hXJluo5z0IKv.tZMTdkO",
+  "role": "admin",
+  "createdAt": {
+    "$date": "2026-12-12T12:30:15.936Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T12:30:15.936Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d50997052ba39cda38ce1"
+  },
+  "name": "Test Exhibitor",
+  "email": "exhibitor@gmail.com",
+  "password": "$2b$10$lI6Ryfneg2zSQ5vzJj86KeXe1aYd9EGcqLNoUatT9r6nvAfTqe31G",
+  "role": "exhibitor",
+  "createdAt": {
+    "$date": "2026-12-12T13:48:09.340Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-12T13:48:09.340Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dc4745e39ebafa3a68bdc"
+  },
+  "name": "Shahid",
+  "email": "shahidafridi10@gmail.com",
+  "password": "$2b$10$SE3UFcdqyzCnWVcD4oGcxOEsu5Ofv2pasCMFHd2vi4mTS1UrVm7YG",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-12T22:02:29.011Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T21:14:41.576Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1f139f4fc22df749640dd8"
+  },
+  "name": "Amir",
+  "email": "amir05@gmail.com",
+  "password": "$2b$10$h3kpnAszdwjLwfvtFcEYa.BEkoaWac0fJkd6ziKuTmSxLVeJlRErC",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-13T21:52:31.420Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-13T21:52:31.420Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1f152e4fc22df749640dda"
+  },
+  "name": "Shadab",
+  "email": "shadab07@gmail.com",
+  "password": "$2b$10$1BkSKc1m8HN/9lek0zkhTeTEx406gep7N9luS3zVXIWBcCQ2Acp32",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-13T21:59:10.779Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-13T21:59:10.779Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b22dccb26b76ffa01e1d5d7"
+  },
+  "name": "Muhammad Rehan",
+  "email": "rehanirtiza.rehan@gmail.com",
+  "password": "$2b$10$uqrqN27OcBPwL2Ot/CcOjuP6w1/9PPrPnm2vxR/tXRTHJjoBrLrUK",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-16T18:47:39.423Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T18:47:39.423Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "name": "Yasir Khan",
+  "email": "yasir00@gmail.com",
+  "password": "$2b$10$nzqjNIi3OwEJY0IQ9mZYX..VnYJGteI0T4POAL.jEBcWQ6dffFREm",
+  "role": "exhibitor",
+  "createdAt": {
+    "$date": "2026-12-17T14:31:51.386Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T14:31:51.386Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b29263fa9a4372cc4e87f70"
+  },
+  "name": "Irtiza Rajput",
+  "email": "irtizaaptech12@gmail.com",
+  "password": "$2b$10$BM3MT./X3Efl5I4BSJZQA.6En1FPEwafA6KK8.EotDEOJuS18qDAC",
+  "role": "attendee",
+  "createdAt": {
+    "$date": "2026-12-21T13:14:40.019Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T13:14:40.019Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2c30ca9aec6bf3135955f1"
+  },
+  "name": "Imran Khan",
+  "email": "muhammadrehan251978@gmail.com",
+  "password": "$2b$10$GP.NMnJkytVP1HwbPSWGvOQBpU/Xg92/9C27S26m7is8QSLYF1Ve6",
+  "role": "exhibitor",
+  "tokenVersion": 0,
+  "createdAt": {
+    "$date": "2026-12-23T20:36:26.505Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T20:36:26.505Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2c32269aec6bf3135955f2"
+  },
+  "name": "Yousuf",
+  "email": "pakistanbazaar7@gmail.com",
+  "password": "$2b$10$sPwqJ.ZlOTKCTVPEDpsR..xCpKpTE45FZYhQyElaKZsgszSaOaBZu",
+  "role": "exhibitor",
+  "tokenVersion": 0,
+  "createdAt": {
+    "$date": "2026-12-23T20:42:14.281Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-23T20:42:14.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Imran Khan",
+  "email": "imran00@gmail.com",
+  "password": "$2b$10$hZGwtVFyPE2VqTzfbUyPaeEpyd1Hx01O5zXcYBBF5I2LVYke8z2fa",
+  "role": "exhibitor",
+  "tokenVersion": 0,
+  "createdAt": {
+    "$date": "2026-12-24T22:56:50.437Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T22:56:50.437Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2da8664515334ed7369a76"
+  },
+  "name": "Jawwad Khan",
+  "email": "jawwad00@gmail.com",
+  "password": "$2b$10$hGnWsJllLsyw/Ltv0IZ0cOl42rtQK7DA3pOpL1TTJk3Z8j5YwP4UC",
+  "role": "attendee",
+  "tokenVersion": 0,
+  "createdAt": {
+    "$date": "2026-12-24T23:19:02.258Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:19:02.258Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,18 @@
+[{
+  "_id": {
+    "$oid": "6b28881bcc763b3d04e8ff31"
+  },
+  "attendee": {
+    "$oid": "6b1f152e4fc22df749640dda"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "createdAt": {
+    "$date": "2026-12-21T01:59:55.879Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-21T01:59:55.879Z"
+  },
+  "__v": 0
+}]

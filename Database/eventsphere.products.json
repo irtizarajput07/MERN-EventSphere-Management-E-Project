@@ -1,0 +1,126 @@
+[{
+  "_id": {
+    "$oid": "6b27c8eb4dcb42f9bf2d475b"
+  },
+  "exhibitor": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "name": "Unauthorized Product Update",
+  "description": "Premium quality customized cricket jersey with moisture-wicking fabric.",
+  "category": "Sportswear",
+  "price": 100,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-20T12:24:11.647Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T16:39:32.476Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2da4c94515334ed7369a73"
+  },
+  "exhibitor": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Ordinary Portland Cement",
+  "description": "Lucky Cement Limited is Pakistan's largest cement manufacturer - and the flagship of a diversified conglomerate spanning power, automobiles, chemicals, and pharmaceuticals.",
+  "category": "Cement / Construction Materials",
+  "price": 1550,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-24T23:03:37.940Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:03:37.940Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2dab254515334ed7369a7a"
+  },
+  "exhibitor": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Missing Profile Test Product",
+  "description": "Product creation validation test.",
+  "category": "Technology",
+  "price": 1000,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-24T23:30:45.780Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:30:45.780Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2dac744515334ed7369a7b"
+  },
+  "exhibitor": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Missing Profile Test Product",
+  "description": "Product creation validation test.",
+  "category": "Technology",
+  "price": 1000,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-24T23:36:20.383Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:36:20.383Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2dac824515334ed7369a7c"
+  },
+  "exhibitor": {
+    "$oid": "6b2da3324515334ed7369a71"
+  },
+  "name": "Missing Profile Product",
+  "description": "Product creation validation test.",
+  "category": "Technology",
+  "price": 1000,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-24T23:36:34.807Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-24T23:36:34.807Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b2dc76278b4d9ba1cdf5ba9"
+  },
+  "exhibitor": {
+    "$oid": "6b1d50997052ba39cda38ce1"
+  },
+  "name": "Suzuki Also",
+  "description": "zychsdcsadkcdsfdfdsfa.",
+  "category": "Mechanic",
+  "price": 30000,
+  "image": "",
+  "status": "active",
+  "createdAt": {
+    "$date": "2026-12-25T01:31:14.317Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-25T01:31:14.317Z"
+  },
+  "__v": 0
+}]

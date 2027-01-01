@@ -1,0 +1,64 @@
+[{
+  "_id": {
+    "$oid": "6b1d6280a5914da9107fdc8b"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "boothNumber": "B-101",
+  "size": "medium",
+  "price": 25000,
+  "status": "booked",
+  "exhibitor": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "createdAt": {
+    "$date": "2026-12-12T15:04:32.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-20T17:43:27.539Z"
+  },
+  "__v": 0,
+  "floorColumn": 1,
+  "floorRow": 1
+},
+{
+  "_id": {
+    "$oid": "6b26dc986e0adc13e4300d76"
+  },
+  "expo": {
+    "$oid": "6b20ffa37233f4798b0378fe"
+  },
+  "boothNumber": "E-101",
+  "size": "medium",
+  "price": 25000,
+  "status": "booked",
+  "exhibitor": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T19:53:32.150Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b27e4564d74cf32935be3a9"
+  },
+  "expo": {
+    "$oid": "6b1d5a729acf8b033750671e"
+  },
+  "boothNumber": "B-102",
+  "size": "medium",
+  "price": 25000,
+  "status": "available",
+  "exhibitor": null,
+  "floorRow": 1,
+  "floorColumn": 2,
+  "createdAt": {
+    "$date": "2026-12-20T14:21:10.452Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-20T14:21:10.452Z"
+  },
+  "__v": 0
+}]

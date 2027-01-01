@@ -1,0 +1,24 @@
+[{
+  "_id": {
+    "$oid": "6b22c11313e91d8e6a34d977"
+  },
+  "expo": {
+    "$oid": "6b219f63e8e2d402b0e0b68b"
+  },
+  "session": {
+    "$oid": "6b1f0fe04fc22df749640dd6"
+  },
+  "name": "Ali Ahmed",
+  "designation": "Senior Software Engineer",
+  "company": "Tech Solutions Pakistan",
+  "bio": "Ali Ahmed is a senior software engineer with expertise in web development and modern software technologies.",
+  "email": "ali.ahmed@gmail.com",
+  "image": "https://i.pravatar.cc/300?img=12",
+  "createdAt": {
+    "$date": "2026-12-16T16:49:23.687Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T16:49:23.687Z"
+  },
+  "__v": 0
+}]

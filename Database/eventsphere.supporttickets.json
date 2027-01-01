@@ -1,0 +1,100 @@
+[{
+  "_id": {
+    "$oid": "6b2085c314a35b254446c12f"
+  },
+  "user": {
+    "$oid": "6b1dc4745e39ebafa3a68bdc"
+  },
+  "subject": "Unable to access Expo Registration",
+  "message": "I am facing an issue while trying to access my expo registration. Please help me resolve this issue.",
+  "category": "registration",
+  "status": "in-progress",
+  "adminReply": "We have received your request. Our support team is investigating the registration issue.",
+  "createdAt": {
+    "$date": "2026-12-15T00:11:47.795Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-15T00:14:49.983Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b20870214a35b254446c130"
+  },
+  "user": {
+    "$oid": "6b1dc4745e39ebafa3a68bdc"
+  },
+  "subject": "Unable to update company profile",
+  "message": "I am unable to update my company profile details. Please check this issue and guide me.",
+  "category": "technical",
+  "status": "in-progress",
+  "adminReply": "Thank you for contacting EventSphere Support. We are reviewing your request and will provide an update shortly.",
+  "createdAt": {
+    "$date": "2026-12-15T00:17:06.025Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-22T21:17:31.497Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b20885914a35b254446c131"
+  },
+  "user": {
+    "$oid": "6b1d50997052ba39cda38ce1"
+  },
+  "subject": "Unable to update company profile",
+  "message": "I am unable to update my company profile details. Please check this issue and guide me.",
+  "category": "technical",
+  "status": "in-progress",
+  "adminReply": "We have received your request. Our technical team is reviewing the issue.",
+  "createdAt": {
+    "$date": "2026-12-15T00:22:49.968Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-16T23:55:45.843Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b23e8e11513dcd17be0cc8f"
+  },
+  "user": {
+    "$oid": "6b1dc4745e39ebafa3a68bdc"
+  },
+  "subject": "Unable to access my account",
+  "message": "I am facing an issue while accessing my attendee account. Please help me resolve this issue.",
+  "category": "technical",
+  "status": "in-progress",
+  "adminReply": "We have received your request. Our technical team is reviewing the issue.",
+  "createdAt": {
+    "$date": "2026-12-17T13:51:29.664Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-17T13:57:00.842Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b26f7d9fb0ca451aa1bca4e"
+  },
+  "user": {
+    "$oid": "6b23f2575d7a3944f7023e64"
+  },
+  "subject": "Booth Reservation Help",
+  "message": "I need help regarding my booth reservation.",
+  "category": "general",
+  "status": "in-progress",
+  "adminReply": "Thank you for contacting EventSphere Support. We are checking your booth reservation request.",
+  "createdAt": {
+    "$date": "2026-12-19T21:32:09.534Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-19T21:36:31.632Z"
+  },
+  "__v": 0
+}]
